@@ -13,4 +13,4 @@ Use the midterm 2016–2023 development and 2024–2025 temporal check. Compare 
 
 ### Rice submission review
 
-The [rice workflow](rice/README.md) implements the midterm comparison and coverage checks. The manuscript, evaluation outputs, stakeholder report, and demo guide are in the coursework workspace. Confirm the author affiliation and submission instructions.
+The [rice workflow](gilmour/README.md) implements the midterm comparison and coverage checks. The manuscript, evaluation outputs, stakeholder report, and demo guide are in the coursework workspace. Confirm the instructor’s submission instructions.
