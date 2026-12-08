@@ -10,3 +10,5 @@
 | F06 | Both | Draft and check IEEE A4 manuscripts | To do | Two formatted manuscripts with actual results and numbered references |
 | F07 | Both | Assemble December 18 submission | To do | Manuscripts, implementation artifacts, data-access documentation, evidence, and stakeholder outputs |
 | F08 | Both | Confirm revised presentation or demo schedule | To do | Instructor's updated instructions |
+| RF01 | Rice | Run proposal-aligned analysis and coverage sensitivity | In progress | Coverage tables, baseline and candidate metrics, temporal check |
+| RF02 | Rice | Produce stakeholder report and IEEE manuscript | To do | Controlled review queue and template-checked paper |
