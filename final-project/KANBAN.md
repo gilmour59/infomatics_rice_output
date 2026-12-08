@@ -12,3 +12,5 @@
 | F08 | Both | Confirm revised presentation or demo schedule | To do | Instructor's updated instructions |
 | RF01 | Rice | Run proposal-aligned analysis and coverage sensitivity | Done | Reproduced in the coursework workspace |
 | RF02 | Rice | Produce stakeholder report and IEEE manuscript | Review | Draft, controlled profiles, and demo guide prepared. Author affiliation pending. |
+| RF03 | Rice | Assemble and verify coursework package | Done | Manuscript, reproducibility guide, data-access note, result evidence, stakeholder report, and demo guide assembled |
+| RF04 | Rice | Confirm affiliation and instructor delivery instructions | To do | Exact author affiliation, accepted upload format, and revised demo schedule |
