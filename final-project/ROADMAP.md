@@ -10,3 +10,7 @@ See the [Kanban](KANBAN.md) and [project rules](../RULES.md).
 ## Rice implementation
 
 Use the midterm 2016–2023 development and 2024–2025 temporal check. Compare production quartiles, K-means (k = 2–6), and hierarchical clustering. Apply the midterm gates for coverage, silhouette, and resampling agreement. Deliver a controlled municipality profile report and an IEEE paper with measured results. If gates fail, use descriptive profiles for planning and retain experimental results as evidence.
+
+### Rice submission review
+
+The [rice workflow](rice/README.md) implements the midterm comparison and coverage checks. The manuscript, evaluation outputs, stakeholder report, and demo guide are in the coursework workspace. Confirm the author affiliation and submission instructions.
